@@ -1,0 +1,241 @@
+.feed{
+    flex: 5.5;
+}
+
+.feedWrapper{
+    padding: 20px;
+}
+
+
+.post {
+	width: 100%;
+	border-radius: 10px;
+	box-shadow: 0px 0px 16px -8px rgba(0, 0, 0, 0.68);
+	margin-bottom: 30px;
+	overflow: hidden;
+}
+
+.postContenedor {
+	padding: 10px;
+}
+
+.postTop {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.postTopIzq {
+	display: flex;
+	align-items: center;
+}
+
+.postImgPerfil {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	object-fit: cover;
+	cursor: pointer;
+}
+
+.postUsuario {
+	font-size: 15px;
+	font-weight: 500;
+	margin: 0 10px;
+}
+
+.postFecha {
+	font-size: 12px;
+}
+
+.postCentro {
+	margin: 20px 0;
+}
+
+.postImg {
+	margin-top: 20px;
+	width: 100%;
+	max-height: 500px;
+	object-fit: contain;
+	border-radius: 15px;
+}
+
+.postBottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.comentar {
+	max-height: 0;
+	overflow: hidden;
+	transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.comentar.show {
+	max-height: 100px; 
+	opacity: 1;
+  }
+  
+  .comentar.hide {
+	max-height: 0;
+	opacity: 0;
+}
+  
+.Comentar{
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	justify-content: end;
+	padding: 10px;
+	margin-bottom: 15px;
+	border-top: #ccc 2px solid;
+	border-bottom: #ccc 2px solid;
+	transition: 0.2s ease-in;
+  }
+
+  .toggleCommentButton {
+	background-color: #ccc;
+	color: white;
+	border: 1px solid #999;
+	padding: 5px 10px;
+	cursor: pointer;
+	border-radius: 5px;
+	height: 30px;
+	width: 50%;
+	transition: 0.2s ease-in;
+  }
+  
+  .toggleCommentButton:hover {
+	background-color: #173a42;
+	color: rgb(234, 233, 233);
+  }
+
+.btn-container {
+	text-align: right;
+}
+
+#toggleBtn {
+	padding: 10px;
+	cursor: pointer;
+	color: white;
+	background-color: #204e5a;
+	border-radius: 10px;
+	border: none;
+	font-size: 16px;
+	transition: 0.2s ease-in;
+}
+
+#toggleBtn:hover {
+	padding: 10px;
+	cursor: pointer;
+	color: rgb(234, 233, 233);
+	background-color: #173a42;
+	transform: scale(1.05);
+}
+
+.show {
+	display: block;
+	transition: opacity 0.3s ease-in-out;
+	transform: translateY(0);
+	opacity: 1;
+}
+  
+ .hide {
+	display: none;
+	opacity: 0;
+	transition: opacity 0.3s ease-in-out;
+	transform: translateY(-50%);
+ }
+
+#formContainer {
+	background-color: #eee;	
+	padding: 10px;
+	transition: 0.08s ease-in;
+}
+
+#formContainer:hover {
+	transform: scale(1.03);
+}
+
+.postComentario {
+	width: 80%;	
+	border-radius: 10px 0 0 10px ;
+	border: none;
+	padding: 10px;
+}
+
+
+.btnComentar {
+	color: #000;
+	background-color: #ccc;
+	height: 40px;
+	border: none;
+	border-radius: 0 10px 10px 0;
+	cursor: pointer;
+	transition: 0.2s ease-in;
+	width: 20%;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.btnComentar:hover {
+	background-color: #173a42;
+	color: white;
+}
+
+label {
+	margin-left: 15px;
+}
+
+#comentario {
+	height: 100px;
+	resize: none;
+	transition: 0.2s ease-in;
+}
+
+#comentario:hover {
+	transform: scale(1.05);
+}
+
+.commentSection {
+	display: flex;
+	align-items: center;
+	border-top: 1px solid #ccc;
+	border-bottom: 1px solid #ccc;
+	padding: 10px 0;
+	margin: 10px 0;
+}
+
+.postImgPerfil {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	object-fit: cover;
+	cursor: pointer;
+	margin-right: 15px;
+}
+
+.commentTop {
+	cursor: pointer;
+	padding-bottom: 30px;
+}
+
+.commentCentro {
+	width: 100%;
+	background-color: #f9f9f9;
+	border-radius: 10px;
+	padding: 10px;
+}
+
+.commentUsuario{
+	font-size: 15px;
+	font-weight: 700;
+	background-color: #f9f9f9;
+	padding: 0;
+}
+
+small {
+	font-size: 10px;
+	font-weight: 300;
+}

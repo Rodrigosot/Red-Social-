@@ -1,0 +1,166 @@
+.post {
+	width: 100%;
+	border-radius: 10px;
+	box-shadow: 0px 0px 16px -8px rgba(0, 0, 0, 0.68);
+	margin-bottom: 30px;
+	overflow: hidden;
+}
+
+.postContenedor {
+	padding: 10px;
+}
+
+.postTop {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.postTopIzq {
+	display: flex;
+	align-items: center;
+}
+
+.postImgPerfil {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	object-fit: cover;
+	cursor: pointer;
+}
+
+.postUsuario {
+	font-size: 15px;
+	font-weight: 500;
+	margin: 0 10px;
+}
+
+.postFecha {
+	font-size: 12px;
+}
+
+.postCentro {
+	margin: 20px 0;
+}
+
+.postImg {
+	margin-top: 20px;
+	width: 100%;
+	max-height: 500px;
+	object-fit: contain;
+}
+
+.postBottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.postBottomIzq {
+	display: flex;
+	align-items: center;
+}
+
+.likeIcon {
+	width: 24px;
+	height: 24px;
+	margin-right: 5px;
+	cursor: pointer;
+}
+
+.postContador {
+	font-size: 15px;
+}
+
+.postComentario {
+	cursor: pointer;
+	border-bottom: 1px dashed gray;
+	font-size: 15px;
+}
+
+.btn-container {
+	text-align: right;
+}
+
+#toggleBtn {
+	padding: 10px;
+	cursor: pointer;
+	color: white;
+	background-color: #204e5a;
+	border-radius: 10px;
+	border: none;
+	font-size: 16px;
+	transition: 0.2s ease-in;
+}
+
+#toggleBtn:hover {
+	padding: 10px;
+	cursor: pointer;
+	color: rgb(234, 233, 233);
+	background-color: #173a42;
+	transform: scale(1.05);
+}
+
+#formContainer {
+	padding: 0 20px;
+	border-radius: 8px;
+	background-color: #f9f9f9;
+	align-items: center;
+	transition: 0.2s ease-in;
+}
+
+#formContainer form {
+	display: flex;
+	flex-direction: column;
+	padding: 20px 0;
+}
+
+#formContainer form label {
+	margin-bottom: 10px;
+}
+
+#formContainer form textarea {
+	padding: 8px;
+	margin-bottom: 20px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	font-size: 16px;
+}
+
+#formContainer form button {
+	padding: 10px;
+	background-color: #007bff;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: 0.2s ease-in;
+}
+
+#formContainer form button:hover {
+	background-color: #0056b3;
+	transform: scale(1.05);
+}
+
+.form-visible {
+	transform: translateY(0%);
+}
+
+.form-hidden {
+	transform: translateY(-150%);
+	display: none;
+}
+
+label {
+	margin-left: 15px;
+}
+
+#comentario {
+	height: 100px;
+	resize: none;
+	transition: 0.2s ease-in;
+}
+
+#comentario:hover {
+	transform: scale(1.05);
+}

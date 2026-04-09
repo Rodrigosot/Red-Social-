@@ -1,0 +1,375 @@
+.feed{
+    flex: 5.5;
+}
+
+.feedWrapper{
+    padding: 20px;
+}
+
+.post {
+	width: 100%;
+	border-radius: 10px;
+	box-shadow: 0px 0px 16px -8px rgba(0, 0, 0, 0.68);
+	margin-bottom: 30px;
+	overflow: hidden;
+}
+
+.postContenedor {
+	padding: 10px;
+}
+
+.postTop {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.postTopIzq {
+	display: flex;
+	align-items: center;
+	cursor: pointer;
+}
+
+.postImgPerfil {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	object-fit: cover;
+	cursor: pointer;
+}
+
+.postUsuario {
+	font-size: 15px;
+	font-weight: 500;
+	margin: 0 10px;
+}
+
+.postFecha {
+	font-size: 12px;
+}
+
+.postCentro {
+	margin: 20px 0;
+}
+
+.postImg {
+	margin-top: 20px;
+	width: 100%;
+	max-height: 500px;
+	object-fit: contain;
+}
+
+.postTopDer {
+	cursor: pointer;
+}
+
+.postBottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.postBottomIzq {
+	display: flex;
+	align-items: center;
+}
+
+.likeIcon {
+	width: 24px;
+	height: 24px;
+	margin-right: 5px;
+	cursor: pointer;
+}
+
+.postContador {
+	font-size: 15px;
+}
+
+.postComentario {
+	cursor: pointer;
+	border-bottom: 1px dashed gray;
+	font-size: 15px;
+}
+
+.btn-container {
+	text-align: right;
+}
+
+#toggleBtn {
+	padding: 10px;
+	cursor: pointer;
+	color: white;
+	background-color: #204e5a;
+	border-radius: 10px;
+	border: none;
+	font-size: 16px;
+	transition: 0.3s ease-in;
+}
+
+#toggleBtn:hover {
+	padding: 10px;
+	cursor: pointer;
+	color: rgb(234, 233, 233);
+	background-color: #173a42;
+	transform: scale(1.05);
+}
+
+#formContainer {
+	padding: 0 20px;
+	border-radius: 8px;
+	background-color: #f9f9f9;
+	align-items: center;
+	transition: 0.5s ease-in;
+}
+
+#formContainer form {
+	display: flex;
+	flex-direction: column;
+	padding: 20px 0;
+}
+
+#formContainer form label {
+	margin-bottom: 10px;
+}
+
+#formContainer form textarea {
+	padding: 8px;
+	margin-bottom: 20px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	font-size: 16px;
+}
+
+#formContainer form button {
+	padding: 10px;
+	background-color: #007bff;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: 0.3s ease-in;
+}
+
+#formContainer form button:hover {
+	background-color: #0056b3;
+	transform: scale(1.05);
+}
+
+.form-visible {
+	transform: translateY(0%);
+}
+
+.form-hidden {
+	transform: translateY(-150%);
+	display: none;
+}
+
+label {
+	margin-left: 15px;
+}
+
+#comentario {
+	height: 100px;
+	resize: none;
+	transition: 0.3s ease-in;
+}
+
+.btnComentar {
+	color: #000;
+	background-color: #ccc;
+	height: 40px;
+	border: none;
+	border-radius: 0 10px 10px 0;
+	cursor: pointer;
+	transition: 0.2s ease-in;
+	width: 20%;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.btnComentar:hover {
+	background-color: #173a42;
+	color: white;
+}
+
+#comentario:hover {
+	transform: scale(1.05);
+}
+/* Estilo base para el menú */
+.postMenu {
+	position: absolute; /* Posicionarlo sobre el post */
+	top: 40px; /* Ajusta la distancia del menú desde la parte superior del post */
+	right: 10px; /* Ajusta la distancia del menú desde el borde derecho */
+	background-color: #fff;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	padding: 10px;
+	box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+	display: none; /* El menú está oculto por defecto */
+	flex-direction: column;
+	gap: 10px;
+	z-index: 999; /* Asegura que el menú esté sobre otros elementos */
+  }
+  
+  /* Mostrar el menú solo si está activo */
+  .postMenu.show {
+	display: flex; /* Muestra el menú cuando tenga la clase "show" */
+  }
+  
+  /* Estilos para los botones dentro del menú */
+  .postMenu button {
+	background-color: transparent;
+	border: none;
+	color: #007bff;
+	font-size: 14px;
+	cursor: pointer;
+	padding: 5px 10px;
+  }
+  
+  .postMenu button:hover {
+	background-color: #f0f0f0;
+	border-radius: 5px;
+  }
+  /* Estilo para el contenedor del post */
+.post {
+	background-color: #fff;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	padding: 10px;
+	margin: 10px 0;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	transition: all 0.3s ease;
+  }
+  
+  /* Estilo para el formulario de edición */
+  .postEditForm {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	padding: 10px;
+	border-radius: 8px;
+	background-color: #f9f9f9;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	margin-top: 15px;
+	transition: all 0.3s ease;
+  }
+  
+  /* Input de título */
+  .postEditForm input {
+	padding: 8px;
+	font-size: 16px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background-color: #fff;
+	outline: none;
+	transition: border-color 0.3s ease;
+  }
+  
+  /* Cambiar color del borde al enfocar el input */
+  .postEditForm input:focus {
+	border-color: #007BFF;
+  }
+  
+  /* Área de texto para el contenido */
+  .postEditForm textarea {
+	padding: 10px;
+	font-size: 16px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background-color: #fff;
+	outline: none;
+	resize: vertical;
+	min-height: 100px;
+	transition: border-color 0.3s ease;
+  }
+  
+  /* Cambiar color del borde al enfocar el textarea */
+  .postEditForm textarea:focus {
+	border-color: #007BFF;
+  }
+  
+  /* Botón de guardar */
+  .postEditForm button {
+	padding: 10px;
+	font-size: 16px;
+	background-color: #28a745;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+  }
+  
+  /* Cambiar color del botón al pasar el mouse */
+  .postEditForm button:hover {
+	background-color: #218838;
+  }
+  
+  /* Añadir espaciado al lado del botón */
+  .postEditForm button + button {
+	margin-left: 10px;
+  }
+
+  .replyForm{
+	margin: 15px;
+	padding: 10px;
+	background-color: #e1e1e1;
+	border-radius: 10px;
+  }	
+  
+  .replyButton{
+	background-color: #007bff;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: 0.3s ease-in;
+	float: right;
+	padding: 5px;
+	transform: translateY(-50%);
+  }
+
+  .btnResponder{
+	color: #000;
+	background-color: #eaeaea;
+	height: 40px;
+	border: none;
+	border-radius: 0 10px 10px 0;
+	cursor: pointer;
+	transition: 0.2s ease-in;
+	width: 20%;
+	font-size: 16px;
+	font-weight: 400;
+  }
+
+  .btnResponder:hover{
+	background-color: #173a42;
+	color: white;
+  }
+
+  .replies{
+	margin: 15px 0 0 15px;
+  }
+
+  .replySection{
+	padding: 10px;
+	background-color: #e1e1e1;
+	border-radius: 10px;
+  }
+  .postTags {
+	margin-top: 10px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 5px;
+  }
+  
+  .postTag {
+	background-color: #f0f0f0;
+	color: #333;
+	padding: 5px 10px;
+	border-radius: 20px;
+	font-size: 12px;
+	cursor: default;
+  }
+
+  

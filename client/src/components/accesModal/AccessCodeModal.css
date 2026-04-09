@@ -1,0 +1,62 @@
+/* AccessCodeModal.css */
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modalContent h2 {
+    margin-bottom: 10px;
+}
+
+.modalContent input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.modalButtons button {
+    background-color: #007bff; /* Blue background color */
+    color: white; /* White text color */
+    font-weight: bold;
+    border: none;
+    border-radius: 20px; /* Rounded corners */
+    padding: 10px 20px; /* Padding to give it a pill shape */
+    cursor: pointer;
+    font-size: 16px;
+    outline: none;
+    transition: background-color 0.3s ease;
+}
+
+.modalButtons button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+.modalButtons button:active {
+    background-color: #004494; /* Even darker blue on active */
+}
+.errorMessage {
+    color: red;
+    font-size: 14px;
+    margin-top: 8px;
+    text-align: center;
+}

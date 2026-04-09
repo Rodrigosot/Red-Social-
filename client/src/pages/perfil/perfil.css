@@ -1,0 +1,136 @@
+.perfil{
+    display: flex;
+}
+  
+.perfilRight{
+    flex: 9;
+}
+
+.perfilRightTop{
+  height: auto;
+}
+
+.perfilCover {
+    height: 320px;
+    position: relative;
+  }
+  
+  .perfilCoverImg {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  
+  .perfilUserImg {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    top: 200px; 
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    border: 3px solid white;
+    z-index: 1; 
+  }
+  
+  .perfilInfo {
+    margin-top: 100px; /* Aumenta este valor para evitar que la descripción quede tapada */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .perfilInfoName {
+    font-size: 24px;
+  }
+  
+  .perfilInfoDesc {
+    font-weight: 300;
+  }
+  
+
+.perfilRightBottom{
+    display: flex;
+}
+
+.perfilRight {
+  position: relative;
+}
+
+.editProfileButton {
+    padding: 10px 15px;
+    background-color: #0b74da;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .editProfileButton:hover {
+    background-color: #065bb5;
+  }
+
+.perfilUserImg {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: 200px; 
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.editProfileButton {
+  background-color: #008CBA;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.barraDerLista {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 10px; 
+  justify-content: space-between;
+}
+
+.barraDerAmigo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  height: 120px; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  text-align: center;
+}
+
+.barraDerImgPerfilCont {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.barraDerProfImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.barraDerOnLine {
+  width: 12px;
+  height: 12px;
+  background-color: green;
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+}

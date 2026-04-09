@@ -1,0 +1,76 @@
+.card-comunidades {
+	position: sticky;
+	top: 4rem;
+	margin-right: 1rem;
+	max-height: 463px;
+	padding: 1rem;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	background-color: #ffffff;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	overflow-y: auto;
+	max-width: 266.25px;
+	min-width: 266.25px;
+}
+
+.titulo {
+	font-size: 1.25rem;
+	font-weight: bold;
+	margin-bottom: 1rem;
+	text-align: center;
+}
+
+.lista-comunidades {
+	display: flex;
+	flex-direction: column;
+}
+
+.elemento-comunidad {
+	display: flex;
+	align-items: center;
+	padding: 0.5rem;
+	border-radius: 6px; /* Borde redondeado para el hover */
+	transition: background-color 0.3s; /* Suaviza el cambio de color */
+	cursor: pointer;
+	text-decoration: none;
+}
+
+/* Efecto de hover en cada elemento de comunidad */
+.elemento-comunidad:hover {
+	background-color: #f3f4f6; /* Color gris claro */
+}
+
+.avatar-comunidad {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	object-fit: cover;
+	margin-right: 0.75rem;
+}
+
+.info-comunidad {
+	display: flex;
+	flex-direction: column;
+}
+
+.nombre-comunidad {
+	font-weight: 600;
+	color: #262626;
+}
+
+.miembros-comunidad {
+	color: #6b7280;
+	font-size: 0.875rem;
+}
+
+.mensaje-no-comunidades {
+	text-align: center;
+	color: #6b7280;
+	font-size: 1rem;
+	margin-top: 2rem;
+}
+
+.loading {
+	text-align: center;
+	color: #4b4b4b;
+}

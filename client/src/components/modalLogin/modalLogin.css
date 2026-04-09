@@ -1,0 +1,68 @@
+.modalOverlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 1000;
+}
+
+.modalContainer {
+	background: white;
+	padding: 20px;
+	border-radius: 8px;
+	width: 300px;
+	text-align: center;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	position: relative;
+}
+
+.modalHeader h3 {
+	margin: 0;
+	font-size: 18px;
+}
+
+.modalBody p {
+	margin: 10px 0;
+	font-size: 14px;
+}
+
+.modalFooter {
+	display: flex;
+	justify-content: space-evenly;
+	margin-top: 20px;
+	gap: -5px;
+}
+
+.modalButton {
+	background-color: #0079d3;
+	color: white;
+	padding: 7px 7px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.modalButton:hover {
+	background-color: #005a8d;
+}
+
+.modalCloseButton {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	background: none;
+	border: none;
+	font-size: 20px;
+	color: #aaa;
+	cursor: pointer;
+}
+
+.modalCloseButton:hover {
+	color: #333;
+}

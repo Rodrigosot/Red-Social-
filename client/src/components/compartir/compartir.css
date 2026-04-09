@@ -1,0 +1,99 @@
+/* ANIMACIONES */
+
+#animar {
+	transform: translateY(50px);
+	animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+	0% {
+		opacity: 0;
+		transform: translateY(50px);
+	}
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.compartir {
+	width: 100%;
+	height: auto;
+	border-radius: 10px;
+	box-shadow: 0px 0px 16px -8px rgba(0, 0, 0, 0.68);
+	margin-bottom: 30px;
+}
+
+.compartirContenedor {
+	padding: 10px;
+}
+
+.compartirParteSuperior {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.compartirFotoPerfil {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	object-fit: cover;
+	margin-right: 10px;
+}
+
+.compartirInput {
+	width: 95%;
+	border-radius: 15px;
+	padding: 10px;
+	margin-bottom: 10px;
+}
+
+.compartirInput:focus {
+	outline: none;
+}
+
+.compartirSeparador {
+	margin: 20px;
+}
+
+.compartirParteInferior {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.compartirOpciones {
+	display: flex;
+	margin-left: 20px;
+}
+
+.compartirOpcion {
+	display: flex;
+	align-items: center;
+	margin-right: 15px;
+	cursor: pointer;
+}
+
+.compartirIcono {
+	font-size: 18px;
+	margin-right: 3px;
+}
+
+.compartirTextoOpcion {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.compartirBoton {
+	border: none;
+	padding: 7px;
+	border-radius: 15px;
+	background-color: #005f73;
+	font-weight: 500;
+	margin-right: 20px;
+	cursor: pointer;
+	color: white;
+	width: 150px;
+	height: 35px;
+}

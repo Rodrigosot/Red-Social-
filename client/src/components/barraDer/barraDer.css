@@ -1,0 +1,53 @@
+.barraDer{
+    flex: 3.5;
+}
+
+.barraContenedor{
+    padding: 20px 20px 0 0;
+}
+
+.barraDerTitulo{
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.barraDerLista{
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.barraDerAmigo{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    transition: all 0.2s ease-in-out;
+}
+
+.barraDerImgPerfilCont{
+    position: relative;
+}
+
+.barraDerAmigo:hover{
+    cursor: pointer;
+    background-color: #d8d8d8;
+    transform: scale(1.05);
+}
+
+.barraDerProfImg{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0.5px solid #d8d8d8;
+}
+
+.barraDerUsuario{
+    font-weight: 500;
+}

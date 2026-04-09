@@ -1,0 +1,76 @@
+.titulo{
+    margin-bottom: 10px;
+    text-align: center;
+    color: #262626;
+}
+
+.card{
+    width: 100%;
+	gap: 10px;
+	max-width: 100%; 
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	padding: 20px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.createContainer {
+	margin: 25px;
+	padding: 30px;
+	width: 60%;
+	background-color: #f4f4f4;
+	border-radius: 10px;
+}
+
+.createForm {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 15px;
+}
+
+.profileCard__title{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.cardCodigo{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+#invitationCode{
+    font-size: 16px;
+    height: 40px;
+    width: 100%;
+    text-align: center;
+    cursor: default;
+    border: 1px solid #ccc;
+}
+
+#invitationCode:hover{
+    outline: none;
+}
+
+/* ANIMACIONES */
+.fade-section {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease, opacity 0.2s ease;
+  }
+  
+  .fade-section.visible {
+    max-height: 200px; 
+    opacity: 1;
+  }
+  
+  .fade-section.hidden {
+    max-height: 0;
+    opacity: 0;
+  }

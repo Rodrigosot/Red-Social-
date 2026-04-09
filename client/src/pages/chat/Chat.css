@@ -1,0 +1,17 @@
+.chat-container {
+  display: flex;
+  height: calc(100vh - 50px); /* Ocupa la altura completa menos 50px */
+  width: 100%;
+  overflow: hidden; /* Evita el scroll en el contenedor principal */
+}
+
+.select-user-message{
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #666;
+  font-size: 1.2em;
+}

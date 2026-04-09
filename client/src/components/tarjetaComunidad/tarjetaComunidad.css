@@ -1,0 +1,338 @@
+/* Estilos generales para el contenedor principal */
+.mainWrapper {
+    padding: 20px;
+    padding-bottom: 0px;
+}
+
+/* Estilo para los contenedores flexibles */
+.containerFlex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Estilo para el banner de la cabecera */
+.headerBanner {
+    height: 100px;
+    background-image: url('https://styles.redditmedia.com/t5_2qs0q/styles/bannerBackgroundImage_7glcgg5ymxp21.png?width=4000&s=9684bc66e812b8730ad694c3f454da8c00a493d7');
+    background-size: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Contenedor de la cabecera con sombra */
+.headerContainer {
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+/* Contenido dentro del contenedor de la cabecera */
+.headerContent {
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    display: flex;
+    gap: 25px;
+}
+
+/* Estilo para la imagen de perfil */
+.profileImageWrapper {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    top: -12px;
+    border: 4px solid white;
+    background-color: white;
+}
+
+/* Estilo para el texto de la cabecera */
+.headerText {
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+}
+
+/* Estilo para el título de la comunidad */
+.titleText {
+    color: #000000;
+    font-size: 1.875rem;
+}
+
+/* Estilo para la descripción de la comunidad */
+.subText {
+    color: #383232a6;
+}
+
+/* Contenedor para los botones */
+.containerFlex {
+    display: flex;
+    gap: 10px;
+    margin-top: 1rem;
+    justify-content: left;
+}
+
+/* Botón para crear publicación en escritorio y móvil */
+.crearPublicacionButtonDesktop,
+.crearPublicacionButtonMobile {
+    border: 2px solid #0079d3;
+    color: #0079d3;
+    background-color: transparent;
+    border-radius: 20px;
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+/* Botón para unirse en escritorio y móvil */
+.unirseButtonDesktop,
+.unirseButtonMobile {
+    background-color: #0079d3;
+    height: 43px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 120px;
+}
+
+/* Botón de seguido en escritorio y móvil */
+.seguidoButtonDesktop,
+.seguidoButtonMobile {
+    border: 2px solid #0079d3;
+    color: #0079d3;
+    background-color: transparent;
+    border-radius: 20px;
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    box-sizing: border-box;
+    white-space: nowrap;
+    width: 120px;
+}
+
+/* Efecto hover para el botón de crear publicación */
+.crearPublicacionButton:hover {
+    background-color: #0079d3;
+    color: white;
+}
+
+/* Icono cruz dentro del botón de crear publicación */
+.iconoCruz {
+    margin-right: 0.5rem;
+}
+
+/* Efecto hover para el botón de unirse */
+.unirseButton:hover {
+    background-color: #1484d6;
+}
+
+/* Hacer que los botones de escritorio sean visibles */
+.crearPublicacionButtonDesktop,
+.unirseButtonDesktop,
+.seguidoButtonDesktop {
+    display: inline-block;
+}
+
+/* Estilos responsivos para dispositivos pequeños */
+@media (max-width: 1023px) {
+    /* En pantallas más pequeñas, ocultamos los botones de escritorio */
+    .crearPublicacionButtonDesktop,
+    .unirseButtonDesktop,
+    .seguidoButtonDesktop {
+        display: none;
+    }
+
+    /* En pantallas más pequeñas, mostramos los botones móviles */
+    .crearPublicacionButtonMobile,
+    .unirseButtonMobile,
+    .seguidoButtonMobile {
+        display: inline-block;
+    }
+}
+.actionButtons {
+	display: flex;
+	gap: 10px;
+	margin-top: 20px;
+}
+
+.editButton, .deleteButton {
+	padding: 10px 15px;
+	border: none;
+	border-radius: 5px;
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.editButton {
+	background-color: #4caf50; /* Verde */
+	color: white;
+	padding: 5px 10px; /* Reducir el relleno */
+	font-size: 12px; /* Reducir el tamaño de la fuente */
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+    height: 30px;
+}
+
+.deleteButton {
+	background-color: #f44336; /* Rojo */
+	color: white;
+	padding: 5px 5px; /* Reducir el relleno */
+	font-size: 12px; /* Reducir el tamaño de la fuente */
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+    height: 30px;
+}
+
+.editButton:hover {
+	background-color: #45a049;
+}
+
+.deleteButton:hover {
+	background-color: #d32f2f;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Fondo semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background: white;
+    border-radius: 15px;
+    padding: 20px 30px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Sombra */
+    animation: slideDown 0.3s ease-out;
+    position: relative;
+}
+
+.modalContent h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.modalContent .formGroup {
+    margin-bottom: 15px;
+}
+
+.modalContent .formGroup label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.modalContent .formGroup input,
+.modalContent .formGroup textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 10px;
+    transition: border-color 0.3s ease;
+}
+
+.modalContent .formGroup input:focus,
+.modalContent .formGroup textarea:focus {
+    border-color: #007bff; /* Azul */
+    outline: none;
+}
+
+.modalContent .profileCard__button {
+    padding: 10px 15px;
+    background-color: #007bff; /* Azul */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    font-size: 14px;
+}
+
+.modalContent .profileCard__button:hover {
+    background-color: #0056b3;
+}
+
+.modalContent .profileCard__imageContainer img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.saveButton,
+.cancelButton {
+    flex: 1;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.saveButton {
+    background-color: #4caf50; /* Verde */
+    color: white;
+}
+
+.saveButton:hover {
+    background-color: #45a049;
+}
+
+.cancelButton {
+    background-color: #f44336; /* Rojo */
+    color: white;
+}
+
+.cancelButton:hover {
+    background-color: #d32f2f;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
