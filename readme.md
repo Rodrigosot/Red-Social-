@@ -10,7 +10,7 @@
 [![Material UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)](https://mui.com/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
 
-**RedSocial** es una plataforma comunitaria full-stack que permite a los usuarios interactuar, compartir contenido y comunicarse en tiempo real. Está construida usando la pila **MERN** (MongoDB, Express, React, Node.js) y cuenta con características de chat en vivo y gestión de archivos multimedia en la nube.
+plataforma comunitaria full-stack que permite a los usuarios interactuar, compartir contenido y comunicarse en tiempo real. Está construida usando la pila **MERN** (MongoDB, Express, React, Node.js) y cuenta con características de chat en vivo y gestión de archivos multimedia en la nube.
 
 ## 🚀 Tecnologías
 
@@ -84,5 +84,3 @@ El proyecto está claramente desacoplado en dos directorios principales:
 * `client/`: Define la UI o aplicación cliente.
   * `src/`: Lógica central en React con soporte para Hooks. Se nutre de los componentes ofrecidos por Material UI.
   * `public/`: Contenido estático general.
-
-# Red-Social-
